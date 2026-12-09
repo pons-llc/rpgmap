@@ -206,7 +206,7 @@ function buildWorldFromBlueprint(opts: {
 }
 
 export function buildAllWorlds(): BuiltWorld[] {
-  // 1. アリア大陸 (Classic DQ balanced world)
+  // 1. アリア大陸 (Classic retro RPG balanced world)
   const ariaBase = buildAriaWorld();
   const aria: BuiltWorld = {
     id: 'aria',
@@ -269,7 +269,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'volcano_caldera',
         worldCol: 24,
         worldRow: 24,
-        chests: [{ item: 'ほのおのたて' }, { item: '火竜のうろこ' }, { item: '500G' }],
+        chests: [{ item: '火焔の盾' }, { item: '火竜鱗の護符' }, { item: '500G' }],
         boss: { name: '溶岩の守護像', message: '「炎の試練を越えた者よ、マグマの鍵を授けよう！」', item: 'マグマの鍵' },
       },
       {
@@ -280,7 +280,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'pyramid_ruins',
         worldCol: 36,
         worldRow: 14,
-        chests: [{ item: 'ほのおのつるぎ' }, { item: '太陽の指輪' }, { item: 'せかいじゅのしずく' }],
+        chests: [{ item: '火焔の剣' }, { item: '太陽の指輪' }, { item: '大樹の朝露' }],
         boss: { name: '炎神の聖火', message: '聖なる炎が勇者の武器に宿った！', item: '聖火の紋章' },
       },
       {
@@ -364,7 +364,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'classic_cave',
         worldCol: 47,
         worldRow: 13,
-        chests: [{ item: 'はやてのリング' }, { item: 'いかずちの杖' }, { item: '600G' }],
+        chests: [{ item: '疾風の指輪' }, { item: '雷鳴の杖' }, { item: '600G' }],
         boss: { name: '嵐の精霊石', message: '追い風が勇者を包み、すべての島への航路が開かれた！', item: '嵐のオーブ' },
       },
       {
@@ -376,7 +376,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         worldCol: 51,
         worldRow: 34,
         chests: [{ item: '海賊のサーベル' }, { item: '大金貨1000G' }, { item: 'キャプテンハット' }],
-        boss: { name: '幽霊船長 バルボッサ', message: '「ワッハッハ！ ワシの財宝を奪いに来たか、面白い！」' },
+        boss: { name: '幽霊船長 グリムバルト', message: '「ワッハッハ！ ワシの財宝を奪いに来たか、面白い！」' },
       },
     ],
   });
@@ -437,7 +437,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'spiral_labyrinth',
         worldCol: 48,
         worldRow: 17,
-        chests: [{ item: '吹雪の剣' }, { item: 'エルフののみぐすり' }, { item: '氷の指輪' }],
+        chests: [{ item: '吹雪の剣' }, { item: '森人の秘薬' }, { item: '氷の指輪' }],
         boss: { name: '永久凍土のオーブ', message: '澄み渡る青い光が勇者を照らした！', item: '氷のオーブ' },
       },
       {
@@ -448,7 +448,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'twin_fortress',
         worldCol: 36,
         worldRow: 10,
-        chests: [{ item: '光のドレス' }, { item: '賢者の杖' }, { item: 'ダイヤモンド' }],
+        chests: [{ item: '月影のドレス' }, { item: '賢者の杖' }, { item: 'ダイヤモンド' }],
         boss: { name: '氷の女王 フレイア', message: '「この極寒の玉座に辿り着くとは…お前の熱き心、試させてもらうわ！」' },
       },
     ],
@@ -508,7 +508,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'spiral_labyrinth',
         worldCol: 14,
         worldRow: 32,
-        chests: [{ item: 'おうごんのツメ' }, { item: 'ルビーのうでわ' }, { item: '777G' }],
+        chests: [{ item: '黄金の鉤爪' }, { item: 'ルビーのうでわ' }, { item: '777G' }],
         boss: { name: 'スフィンクスの石像', message: '「知恵ある旅人よ、砂漠の秘鍵を授けよう！」', item: '砂漠の秘鍵' },
       },
       {
@@ -519,7 +519,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'classic_cave',
         worldCol: 33,
         worldRow: 11,
-        chests: [{ item: '魔法の絨毯の切れ端' }, { item: '星降るうでわ' }, { item: '500G' }],
+        chests: [{ item: '魔法の絨毯の切れ端' }, { item: '流星のうでわ' }, { item: '500G' }],
         boss: { name: '古代オアシスの泉', message: '枯れない泉の水が勇者の体力を全回復した！', item: '生命の聖水' },
       },
       {
@@ -530,7 +530,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'pyramid_ruins',
         worldCol: 49,
         worldRow: 15,
-        chests: [{ item: '太陽の王冠' }, { item: 'ファラオの杖' }, { item: '2000G' }],
+        chests: [{ item: '日輪の王冠' }, { item: 'ファラオの杖' }, { item: '2000G' }],
         boss: { name: '太陽王 ラムセス', message: '「我が神殿の謎を解いたか！ 永遠の黄金を称えよう！」' },
       },
     ],
@@ -589,7 +589,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'spiral_labyrinth',
         worldCol: 18,
         worldRow: 13,
-        chests: [{ item: '妖精の笛' }, { item: 'せかいじゅの葉' }, { item: 'みどりのコケ' }],
+        chests: [{ item: '精霊の角笛' }, { item: '大樹の若葉' }, { item: 'みどりのコケ' }],
         boss: { name: '古樹の精霊', message: '「森を愛する者よ、世界樹の祝福を授けよう！」', item: '精霊の雫' },
       },
       {
@@ -600,8 +600,8 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'sunken_cavern',
         worldCol: 46,
         worldRow: 33,
-        chests: [{ item: '水の羽衣' }, { item: 'エメラルド' }, { item: '550G' }],
-        boss: { name: '清流の守護竜', message: '「濁りなき瞳を持つ勇者よ、先へ進むがよい！」', item: '竜のうろこ' },
+        chests: [{ item: '清流のローブ' }, { item: 'エメラルド' }, { item: '550G' }],
+        boss: { name: '清流の守護竜', message: '「濁りなき瞳を持つ勇者よ、先へ進むがよい！」', item: '竜鱗の護符' },
       },
       {
         id: 'ygg-sanctuary',
@@ -611,7 +611,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'twin_fortress',
         worldCol: 50,
         worldRow: 19,
-        chests: [{ item: '世界樹の剣' }, { item: '祝福の杖' }, { item: '金の果実' }],
+        chests: [{ item: '大樹の剣' }, { item: '祝福の杖' }, { item: '金の果実' }],
         boss: { name: '世界樹の守護神', message: '「よくぞ辿り着いた。大樹海の光は永遠に共にある！」' },
       },
     ],
@@ -834,7 +834,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'sunken_cavern',
         worldCol: 15,
         worldRow: 14,
-        chests: [{ item: '天空の兜' }, { item: 'みずのリング' }, { item: '700G' }],
+        chests: [{ item: '蒼穹の兜' }, { item: 'みずのリング' }, { item: '700G' }],
         boss: { name: '西の封印柱', message: '内海の中央神殿へ続く西の封印が解かれた！', item: '西の星石' },
       },
       {
@@ -845,7 +845,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'spiral_labyrinth',
         worldCol: 49,
         worldRow: 34,
-        chests: [{ item: '天空の盾' }, { item: '命のきのみ' }, { item: '900G' }],
+        chests: [{ item: '蒼穹の盾' }, { item: '活力の実' }, { item: '900G' }],
         boss: { name: '東の封印柱', message: '内海の中央神殿へ続く東の封印が解かれた！', item: '東の星石' },
       },
       {
@@ -856,7 +856,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'pyramid_ruins',
         worldCol: 32,
         worldRow: 24,
-        chests: [{ item: '天空の剣' }, { item: '天空のよろい' }, { item: '賢者の石' }],
+        chests: [{ item: '蒼穹の剣' }, { item: '蒼穹のよろい' }, { item: '賢者の石' }],
         boss: { name: '天空の守護竜 ゼニス', message: '「四方の橋を渡り中央へ至った勇者よ、真の力を解放せよ！」' },
       },
     ],
@@ -907,7 +907,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'ice_glacier',
         worldCol: 16,
         worldRow: 14,
-        chests: [{ item: '光の兜' }, { item: 'せかいじゅのしずく' }, { item: '1200G' }],
+        chests: [{ item: '白光の兜' }, { item: '大樹の朝露' }, { item: '1200G' }],
         boss: { name: '氷魔将 グラシア', message: '「第一の封印を破るとは…だが先には更なる地獄が待つ！」', item: '闇払いの紋章・氷' },
       },
       {
@@ -918,7 +918,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'volcano_caldera',
         worldCol: 44,
         worldRow: 30,
-        chests: [{ item: '光の盾' }, { item: 'ほのおのリング' }, { item: '1500G' }],
+        chests: [{ item: '白光の盾' }, { item: '火焔の指輪' }, { item: '1500G' }],
         boss: { name: '炎魔将 インフェルノ', message: '「見事だ勇者よ…我が炎を越えて大魔王のもとへ行け！」', item: '闇払いの紋章・炎' },
       },
       {
@@ -929,7 +929,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'twin_fortress',
         worldCol: 32,
         worldRow: 18,
-        chests: [{ item: 'ロトのよろい' }, { item: 'けんじゃのいし' }, { item: '1800G' }],
+        chests: [{ item: '暁のよろい' }, { item: '癒やしの宝珠' }, { item: '1800G' }],
         boss: { name: '暗黒騎士長 デュラン', message: '「この砦を抜けたならば、もはや大魔王の玉座は目の前だ！」', item: '魔王城の鍵' },
       },
       {
@@ -940,7 +940,7 @@ export function buildAllWorlds(): BuiltWorld[] {
         template: 'demon_throne',
         worldCol: 51,
         worldRow: 12,
-        chests: [{ item: '王者の剣' }, { item: '光の玉' }],
+        chests: [{ item: 'ほまれの剣' }, { item: '暁光の宝珠' }],
         boss: { name: '終末大魔王 アビスロード', message: '「10の世界を越えし勇者よ！ すべての闇を懸けて、いざ最終決戦だ！」' },
       },
     ],

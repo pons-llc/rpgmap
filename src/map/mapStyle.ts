@@ -37,7 +37,7 @@ export function registerLandmarkLabelImages(
     canvas.width = w;
     canvas.height = h;
 
-    // DQ-style black pill with crisp white pixel border
+    // Retro-RPG-style black pill with crisp white pixel border
     ctx.fillStyle = lm.dungeonId ? 'rgba(28, 10, 32, 0.92)' : 'rgba(10, 12, 22, 0.88)';
     ctx.fillRect(1, 1, w - 2, h - 2);
 
@@ -70,7 +70,7 @@ export function createRpgMapStyle(tileBaseUrl: string): StyleSpecification {
 
   return {
     version: 8,
-    name: 'DQ Vector Tile RPG Map',
+    name: 'Vector Tile RPG Map',
     sources: {
       'world-mvt': {
         type: 'vector',

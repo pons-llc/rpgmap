@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DQ Vector Tile RPG Map — 10の冒険世界（ベクトルタイル）</title>
+    <title>Vector Tile RPG Map — 10の冒険世界（ベクトルタイル）</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -17,7 +17,7 @@
       <div id="transition-overlay" class="transition-overlay"></div>
 
       <!-- Top-Left: Status Window -->
-      <aside class="dq-window status-panel" aria-label="ステータス">
+      <aside class="rpg-window status-panel" aria-label="ステータス">
         <div class="status-header">
           <span id="mode-badge" class="mode-badge mode-world">WORLD Z=5 固定</span>
           <span id="treasure-counter" class="treasure-badge">たから 0/11</span>
@@ -35,32 +35,32 @@
       </aside>
 
       <!-- Top-Right: Command Window -->
-      <nav class="dq-window command-panel" aria-label="コマンド">
+      <nav class="rpg-window command-panel" aria-label="コマンド">
         <div class="panel-title">コマンド</div>
-        <button id="btn-action" class="dq-cmd primary" type="button" hidden>
+        <button id="btn-action" class="rpg-cmd primary" type="button" hidden>
           <span class="cursor">▶</span><span id="btn-action-label">なかにはいる</span>
         </button>
-        <button id="btn-world-gallery" class="dq-cmd highlight" type="button">
+        <button id="btn-world-gallery" class="rpg-cmd highlight" type="button">
           <span class="cursor">▶</span>せかいを えらぶ (10)
         </button>
-        <button id="btn-share-url" class="dq-cmd" type="button">
+        <button id="btn-share-url" class="rpg-cmd" type="button">
           <span class="cursor">▶</span>URLを コピー
         </button>
-        <button id="btn-zoom-warp" class="dq-cmd" type="button">
-          <span class="cursor">▶</span>ルーラ（いどう）
+        <button id="btn-zoom-warp" class="rpg-cmd" type="button">
+          <span class="cursor">▶</span>ワープ（いどう）
         </button>
-        <button id="btn-center-hero" class="dq-cmd" type="button">
+        <button id="btn-center-hero" class="rpg-cmd" type="button">
           <span class="cursor">▶</span>ゆうしゃに 注目
         </button>
-        <button id="btn-toggle-mvt" class="dq-cmd" type="button">
+        <button id="btn-toggle-mvt" class="rpg-cmd" type="button">
           <span class="cursor">▶</span>MVT枠: <span id="mvt-state">OFF</span>
         </button>
-        <button id="btn-toggle-legend" class="dq-cmd" type="button">
+        <button id="btn-toggle-legend" class="rpg-cmd" type="button">
           <span class="cursor">▶</span>マップ凡例
         </button>
         <a
           id="link-github"
-          class="dq-cmd"
+          class="rpg-cmd"
           href="https://github.com/pons-llc/rpgmap"
           target="_blank"
           rel="noopener noreferrer"
@@ -70,29 +70,29 @@
       </nav>
 
       <!-- Popup: 10-World Gallery Modal -->
-      <section id="gallery-modal" class="dq-window gallery-modal" hidden>
+      <section id="gallery-modal" class="rpg-window gallery-modal" hidden>
         <div class="modal-header">
           <span>冒険する世界を えらぶ（全10マップ・URL共有対応）</span>
-          <button id="btn-close-gallery" class="dq-mini-btn" type="button">とじる</button>
+          <button id="btn-close-gallery" class="rpg-mini-btn" type="button">とじる</button>
         </div>
         <div id="gallery-grid" class="gallery-grid"></div>
         <div id="gallery-footer" class="gallery-footer"></div>
       </section>
 
-      <!-- Popup: Zoom / Warp (ルーラ) Menu -->
-      <section id="warp-modal" class="dq-window modal-panel" hidden>
+      <!-- Popup: Zoom / Warp (ワープ) Menu -->
+      <section id="warp-modal" class="rpg-window modal-panel" hidden>
         <div class="modal-header">
-          <span>ルーラ — どこへ いきますか？</span>
-          <button id="btn-close-warp" class="dq-mini-btn" type="button">とじる</button>
+          <span>ワープ — どこへ いきますか？</span>
+          <button id="btn-close-warp" class="rpg-mini-btn" type="button">とじる</button>
         </div>
         <div id="warp-list" class="warp-list"></div>
       </section>
 
       <!-- Popup: Legend (凡例) Menu -->
-      <section id="legend-modal" class="dq-window modal-panel legend-modal" hidden>
+      <section id="legend-modal" class="rpg-window modal-panel legend-modal" hidden>
         <div class="modal-header">
           <span>マップ凡例（ベクトルタイル表現）</span>
-          <button id="btn-close-legend" class="dq-mini-btn" type="button">とじる</button>
+          <button id="btn-close-legend" class="rpg-mini-btn" type="button">とじる</button>
         </div>
         <div id="legend-content" class="legend-grid"></div>
         <div id="tile-stats" class="tile-stats"></div>
@@ -100,7 +100,7 @@
 
       <!-- Bottom-Right: D-Pad & Controls Hint -->
       <div class="controls-dock">
-        <div class="dq-window dpad-panel" aria-label="移動パッド">
+        <div class="rpg-window dpad-panel" aria-label="移動パッド">
           <div class="dpad-grid">
             <span></span>
             <button class="dpad-btn" data-dir="up" type="button" aria-label="北へ移動">▲</button>
@@ -120,8 +120,8 @@
         </div>
       </div>
 
-      <!-- Bottom-Center: DQ Message Window -->
-      <section id="message-box" class="dq-window message-panel" aria-live="polite">
+      <!-- Bottom-Center: Message Window -->
+      <section id="message-box" class="rpg-window message-panel" aria-live="polite">
         <div id="message-text" class="message-text">
           10の冒険世界へようこそ！ 右上の「せかいを えらぶ」で10マップを切り替え、「URLを コピー」でみんなに共有できます。
         </div>

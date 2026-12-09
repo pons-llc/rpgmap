@@ -1,12 +1,12 @@
 :root {
-  --dq-bg: rgba(8, 10, 22, 0.93);
-  --dq-border: #f8fafc;
-  --dq-accent: #facc15;
-  --dq-cyan: #38bdf8;
-  --dq-purple: #c084fc;
-  --dq-text: #f8fafc;
-  --dq-muted: #94a3b8;
-  --dq-font: 'DotGothic16', 'MS Gothic', 'Courier New', monospace;
+  --rpg-bg: rgba(8, 10, 22, 0.93);
+  --rpg-border: #f8fafc;
+  --rpg-accent: #facc15;
+  --rpg-cyan: #38bdf8;
+  --rpg-purple: #c084fc;
+  --rpg-text: #f8fafc;
+  --rpg-muted: #94a3b8;
+  --rpg-font: 'DotGothic16', 'MS Gothic', 'Courier New', monospace;
 }
 
 * {
@@ -27,8 +27,8 @@ body,
   height: 100%;
   overflow: hidden;
   background: #070a14;
-  color: var(--dq-text);
-  font-family: var(--dq-font);
+  color: var(--rpg-text);
+  font-family: var(--rpg-font);
   letter-spacing: 0.04em;
 }
 
@@ -76,16 +76,16 @@ body,
   opacity: 0.9;
 }
 
-/* Classic Dragon Quest Window */
-.dq-window {
+/* Retro RPG Window */
+.rpg-window {
   position: relative;
-  background: var(--dq-bg);
-  border: 3px solid var(--dq-border);
+  background: var(--rpg-bg);
+  border: 3px solid var(--rpg-border);
   border-radius: 7px;
   box-shadow:
     inset 0 0 0 2px #0f172a,
     0 8px 24px rgba(0, 0, 0, 0.75);
-  color: var(--dq-text);
+  color: var(--rpg-text);
   z-index: 10;
 }
 
@@ -126,7 +126,7 @@ body,
 
 .treasure-badge {
   font-size: 12px;
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
 }
 
 .area-title {
@@ -152,7 +152,7 @@ body,
 }
 
 .status-grid .label {
-  color: var(--dq-muted);
+  color: var(--rpg-muted);
   font-size: 11px;
   margin-right: 3px;
 }
@@ -165,7 +165,7 @@ body,
 }
 
 .tile-row code {
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   color: #86efac;
   font-size: 12px;
 }
@@ -184,13 +184,13 @@ body,
 
 .panel-title {
   font-size: 13px;
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
   border-bottom: 1px dashed rgba(248, 250, 252, 0.35);
   padding-bottom: 4px;
   margin-bottom: 4px;
 }
 
-.dq-cmd {
+.rpg-cmd {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -198,8 +198,8 @@ body,
   background: transparent;
   border: 1px solid transparent;
   border-radius: 4px;
-  color: var(--dq-text);
-  font-family: var(--dq-font);
+  color: var(--rpg-text);
+  font-family: var(--rpg-font);
   font-size: 14px;
   padding: 5px 6px;
   text-align: left;
@@ -209,32 +209,32 @@ body,
   box-sizing: border-box;
 }
 
-.dq-cmd .cursor {
+.rpg-cmd .cursor {
   opacity: 0;
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
   font-size: 12px;
 }
 
-.dq-cmd:hover,
-.dq-cmd:focus-visible {
+.rpg-cmd:hover,
+.rpg-cmd:focus-visible {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.35);
   outline: none;
 }
 
-.dq-cmd:hover .cursor,
-.dq-cmd:focus-visible .cursor,
-.dq-cmd.primary .cursor {
+.rpg-cmd:hover .cursor,
+.rpg-cmd:focus-visible .cursor,
+.rpg-cmd.primary .cursor {
   opacity: 1;
 }
 
-.dq-cmd.primary {
+.rpg-cmd.primary {
   color: #fef08a;
   background: rgba(250, 204, 21, 0.14);
   border-color: rgba(250, 204, 21, 0.55);
 }
 
-.dq-cmd.highlight {
+.rpg-cmd.highlight {
   color: #7dd3fc;
   background: rgba(56, 189, 248, 0.12);
   border-color: rgba(56, 189, 248, 0.4);
@@ -274,12 +274,12 @@ body,
 }
 
 .world-card:hover {
-  border-color: var(--dq-accent);
+  border-color: var(--rpg-accent);
   background: rgba(250, 204, 21, 0.1);
 }
 
 .world-card.active {
-  border-color: var(--dq-accent);
+  border-color: var(--rpg-accent);
   background: rgba(250, 204, 21, 0.15);
 }
 
@@ -327,7 +327,7 @@ body,
 
 .world-card-meta {
   font-size: 11px;
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -358,14 +358,14 @@ body,
   border: 1px solid rgba(248, 250, 252, 0.45);
   border-radius: 4px;
   color: #f8fafc;
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   font-size: 11px;
   padding: 2px 7px;
   cursor: pointer;
 }
 
 .card-share-btn:hover {
-  border-color: var(--dq-accent);
+  border-color: var(--rpg-accent);
   color: #fef08a;
 }
 
@@ -411,21 +411,21 @@ body,
   padding-bottom: 6px;
   margin-bottom: 10px;
   font-size: 14px;
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
 }
 
-.dq-mini-btn {
+.rpg-mini-btn {
   background: transparent;
   color: #f8fafc;
   border: 1px solid rgba(248, 250, 252, 0.5);
   border-radius: 4px;
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   font-size: 12px;
   padding: 2px 8px;
   cursor: pointer;
 }
 
-.dq-mini-btn:hover {
+.rpg-mini-btn:hover {
   background: rgba(255, 255, 255, 0.16);
 }
 
@@ -437,7 +437,7 @@ body,
 
 .warp-group-title {
   font-size: 12px;
-  color: var(--dq-cyan);
+  color: var(--rpg-cyan);
   margin-top: 6px;
   margin-bottom: 2px;
 }
@@ -452,7 +452,7 @@ body,
   border-radius: 5px;
   padding: 6px 8px;
   color: #fff;
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   font-size: 14px;
   cursor: pointer;
   text-align: left;
@@ -460,7 +460,7 @@ body,
 
 .warp-item:hover {
   background: rgba(250, 204, 21, 0.15);
-  border-color: var(--dq-accent);
+  border-color: var(--rpg-accent);
 }
 
 .warp-item-left {
@@ -518,7 +518,7 @@ body,
 .legend-item .sub {
   display: block;
   font-size: 10px;
-  color: var(--dq-muted);
+  color: var(--rpg-muted);
 }
 
 .tile-stats {
@@ -558,7 +558,7 @@ body,
   border: 2px solid rgba(248, 250, 252, 0.65);
   border-radius: 5px;
   color: #ffffff;
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   font-size: 14px;
   cursor: pointer;
   display: flex;
@@ -569,11 +569,11 @@ body,
 .dpad-btn:hover,
 .dpad-btn:active {
   background: rgba(250, 204, 21, 0.28);
-  border-color: var(--dq-accent);
+  border-color: var(--rpg-accent);
 }
 
 .dpad-btn.center {
-  color: var(--dq-accent);
+  color: var(--rpg-accent);
   font-size: 12px;
 }
 
@@ -614,10 +614,10 @@ body,
 
 .msg-btn {
   background: rgba(250, 204, 21, 0.16);
-  border: 2px solid var(--dq-accent);
+  border: 2px solid var(--rpg-accent);
   border-radius: 5px;
   color: #fef08a;
-  font-family: var(--dq-font);
+  font-family: var(--rpg-font);
   font-size: 13px;
   padding: 4px 12px;
   cursor: pointer;

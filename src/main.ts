@@ -511,7 +511,7 @@ class RpgMapApp {
       this.elTileText.textContent = `${this.meta.id}/${tile.z}/${tile.x}/${tile.y}.pbf`;
 
       this.elBtnAction.hidden = false;
-      this.elBtnActionLabel.textContent = 'リレミト（外へ出る）';
+      this.elBtnActionLabel.textContent = 'だっしゅつ（外へ出る）';
     }
   }
 
@@ -765,7 +765,7 @@ class RpgMapApp {
     this.updateHud();
     this.syncBrowserUrl();
     this.setMessage(
-      `【${dungeon.name}】(${dungeon.subtitle}) に入った！ 宝箱や最奥を目指そう。階段を踏むか「リレミト」で外へ出られる。`
+      `【${dungeon.name}】(${dungeon.subtitle}) に入った！ 宝箱や最奥を目指そう。階段を踏むか「だっしゅつ」で外へ出られる。`
     );
     this.isTransitioning = false;
   }
@@ -834,14 +834,14 @@ class RpgMapApp {
     this.isTransitioning = false;
 
     if (lm.dungeonId) {
-      this.setMessage(`ルーラで【${lm.name}】の前に 降り立った！ ${lm.description}`, [
+      this.setMessage(`ワープで【${lm.name}】の前に 降り立った！ ${lm.description}`, [
         {
           label: `なかへ入る (Z=${DUNGEON_ZOOM})`,
           onClick: () => void this.enterDungeon(lm.dungeonId!),
         },
       ]);
     } else {
-      this.setMessage(`ルーラで【${lm.name}】へ 移動した！ ${lm.description}`);
+      this.setMessage(`ワープで【${lm.name}】へ 移動した！ ${lm.description}`);
     }
   }
 
@@ -870,7 +870,7 @@ class RpgMapApp {
           });
         }
         actions.push({
-          label: 'ここへルーラ',
+          label: 'ここへワープ',
           secondary: Boolean(lm.dungeonId),
           onClick: () => void this.warpToLandmark(lm),
         });
@@ -1125,7 +1125,7 @@ class RpgMapApp {
       );
     });
 
-    // Warp (ルーラ) modal toggle
+    // Warp (ワープ) modal toggle
     this.elBtnWarp.addEventListener('click', () => {
       const willOpen = this.elWarpModal.hidden;
       this.closeModals();

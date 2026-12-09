@@ -227,7 +227,7 @@ export function buildWorldGrid(): {
     }
   }
 
-  // 4. Add classic DQ mountain rings & scenic forests
+  // 4. Add classic retro RPG mountain rings & scenic forests
   // Protective mountain crescent behind Demon Castle
   const demonPeaks: [number, number][] = [
     [51, 17], [52, 16], [53, 16], [54, 16], [55, 17], [56, 18], [56, 19],
@@ -335,7 +335,7 @@ export function buildWorldGrid(): {
     },
     {
       id: 'rada-town',
-      name: 'ラダの町',
+      name: 'ルーメの町',
       type: 'town',
       col: 23,
       row: 24,
@@ -402,7 +402,7 @@ export function buildWorldGrid(): {
     },
     {
       id: 'demon-castle',
-      name: '魔王城 ゾーマデイル',
+      name: '魔王城 ノクタール',
       type: 'demon_castle',
       col: 53,
       row: 20,
@@ -583,15 +583,15 @@ export function buildDungeons(): DungeonData[] {
         key: '1',
         type: 'chest',
         name: '宝箱',
-        message: '宝箱を開けた！ 「やくそう」を 3個 手に入れた！',
-        item: 'やくそう',
+        message: '宝箱を開けた！ 「いやし草」を 3個 手に入れた！',
+        item: 'いやし草',
       },
       {
         key: '2',
         type: 'chest',
         name: '宝箱',
-        message: '宝箱を開けた！ 「はがねのたて」を 手に入れた！',
-        item: 'はがねのたて',
+        message: '宝箱を開けた！ 「鋼鉄の盾」を 手に入れた！',
+        item: '鋼鉄の盾',
       },
       {
         key: '3',
@@ -644,8 +644,8 @@ export function buildDungeons(): DungeonData[] {
         key: '1',
         type: 'chest',
         name: '古代の宝箱',
-        message: '宝箱を開けた！ 「まほうのせいすい」を 手に入れた！',
-        item: 'まほうのせいすい',
+        message: '宝箱を開けた！ 「魔力の泉水」を 手に入れた！',
+        item: '魔力の泉水',
       },
       {
         key: '2',
@@ -703,8 +703,8 @@ export function buildDungeons(): DungeonData[] {
         key: '1',
         type: 'chest',
         name: '凍った宝箱',
-        message: '氷を割って開けた！ 「みずのはごろも」を 手に入れた！',
-        item: 'みずのはごろも',
+        message: '氷を割って開けた！ 「波紋のローブ」を 手に入れた！',
+        item: '波紋のローブ',
       },
       {
         key: '2',
@@ -717,8 +717,8 @@ export function buildDungeons(): DungeonData[] {
         key: '3',
         type: 'chest',
         name: '宝箱',
-        message: '宝箱を開けた！ 「せかいじゅの葉」を 手に入れた！',
-        item: 'せかいじゅの葉',
+        message: '宝箱を開けた！ 「大樹の若葉」を 手に入れた！',
+        item: '大樹の若葉',
       },
       {
         key: 'B',
@@ -730,10 +730,10 @@ export function buildDungeons(): DungeonData[] {
     ]
   );
 
-  // 4. Demon Castle Zomadale (魔王城 ゾーマデイル) at (53, 20)
+  // 4. Demon Castle Noctarl (魔王城 ノクタール) at (53, 20)
   const demonCastle = parseDungeonAscii(
     'demon-castle',
-    '魔王城 ゾーマデイル',
+    '魔王城 ノクタール',
     '最上階 — 魔王の玉座の間',
     'demon_castle',
     53,
@@ -766,20 +766,20 @@ export function buildDungeons(): DungeonData[] {
         key: '1',
         type: 'chest',
         name: '魔王城の宝箱',
-        message: '宝箱を開けた！ 「ロトのよろい」を 手に入れた！',
-        item: 'ロトのよろい',
+        message: '宝箱を開けた！ 「暁のよろい」を 手に入れた！',
+        item: '暁のよろい',
       },
       {
         key: '2',
         type: 'chest',
         name: '魔王城の宝箱',
-        message: '宝箱を開けた！ 「けんじゃのいし」を 手に入れた！',
-        item: 'けんじゃのいし',
+        message: '宝箱を開けた！ 「癒やしの宝珠」を 手に入れた！',
+        item: '癒やしの宝珠',
       },
       {
         key: 'B',
         type: 'boss',
-        name: '大魔王 ゾーマデイル',
+        name: '大魔王 ノクタール',
         message: '「よくぞここまで辿り着いたな、勇者よ！ 世界の命運を賭け、いざ勝負！」',
       },
     ]
