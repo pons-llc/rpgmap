@@ -112,3 +112,9 @@ npm run preview
    ```
 
 公開後は `?map=ignis` や `?map=ring` などの URL で各世界を直接共有できます。
+
+---
+
+## ライセンス
+
+[MIT License](LICENSE)

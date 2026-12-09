@@ -205,6 +205,8 @@ body,
   text-align: left;
   cursor: pointer;
   transition: background 0.12s ease, border-color 0.12s ease;
+  text-decoration: none;
+  box-sizing: border-box;
 }
 
 .dq-cmd .cursor {

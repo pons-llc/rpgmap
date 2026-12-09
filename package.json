@@ -2,6 +2,7 @@
   "name": "dq-vector-tile-rpg-map",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "generate:tiles": "tsx scripts/generate-tiles.ts",
